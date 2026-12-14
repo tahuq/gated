@@ -1,0 +1,4 @@
+[project]
+name = "gated"
+version = "0.1.0"
+description = "Minor units checks for monetary amounts (python, single file, no dependencies)"
